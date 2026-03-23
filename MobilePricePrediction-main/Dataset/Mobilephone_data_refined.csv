@@ -1,0 +1,482 @@
+Sr. No.,Name,Brand,Model,Battery capacity (mAh),Screen size (inches),Touchscreen,Resolution x,Resolution y,Processor,RAM (MB),Internal storage (GB),Rear camera,Front camera,Operating system,Wi-Fi,Bluetooth,GPS,Number of SIMs,3G,4G/ LTE,Price
+0,OnePlus 7T Pro McLaren Edition,OnePlus,7T Pro McLaren Edition,4085,6.67,Yes,1440,3120,Snapdragon 8 Gen-Series,12000,256.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,58998
+1,Realme X2 Pro,Realme,X2 Pro,4000,6.5,Yes,1080,2400,MediaTek Dimensity,6000,64.0,64.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,27999
+2,iPhone 11 Pro Max,Apple,iPhone 11 Pro Max,3969,6.5,Yes,1242,2688,Apple A-Series,4000,64.0,12.0,12.0,iOS,Yes,Yes,Yes,2,Yes,Yes,106900
+3,iPhone 11,Apple,iPhone 11,3110,6.1,Yes,828,1792,Apple A-Series,4000,64.0,12.0,12.0,iOS,Yes,Yes,Yes,2,Yes,Yes,62900
+5,OnePlus 7T,OnePlus,7T,3800,6.55,Yes,1080,2400,MediaTek Dimensity,8000,128.0,48.0,16.0,Android,Yes,Yes,No,2,Yes,Yes,34930
+6,OnePlus 7T Pro,OnePlus,7T Pro,4085,6.67,Yes,1440,3120,Snapdragon 8 Gen-Series,8000,256.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,52990
+7,Samsung Galaxy Note 10+,Samsung,Galaxy Note 10+,4300,6.8,Yes,1440,3040,Snapdragon 8 Gen-Series,12000,256.0,12.0,10.0,Android,Yes,Yes,Yes,2,Yes,Yes,79699
+8,Asus ROG Phone 2,Asus,ROG Phone 2,6000,6.59,Yes,1080,2340,MediaTek Dimensity,8000,128.0,48.0,24.0,Android,Yes,Yes,Yes,1,Yes,Yes,37999
+9,Xiaomi Redmi K20 Pro,Xiaomi,Redmi K20 Pro,4000,6.39,Yes,1080,2340,MediaTek Dimensity,6000,128.0,48.0,20.0,Android,Yes,Yes,Yes,2,No,No,23190
+10,Oppo K3,Oppo,K3,3765,6.5,Yes,1080,2340,MediaTek Dimensity,6000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,23990
+11,Realme X,Realme,X,3765,6.53,Yes,1080,2340,MediaTek Helio G-Series,4000,128.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,14999
+12,Xiaomi Redmi K20,Xiaomi,Redmi K20,4000,6.39,Yes,1080,2340,MediaTek Helio G-Series,6000,64.0,48.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,19282
+13,OnePlus 7 Pro,OnePlus,7 Pro,4000,6.67,Yes,1440,3120,MediaTek Dimensity,6000,128.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,39995
+14,Oppo Reno 10x Zoom,Oppo,Reno 10x Zoom,4065,6.6,Yes,1080,2340,MediaTek Dimensity,6000,128.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,36990
+15,Realme 3 Pro,Realme,3 Pro,4045,6.3,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,16.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,13999
+16,Huawei P30 Pro,Huawei,P30 Pro,4200,6.47,Yes,1080,2340,Snapdragon 8 Gen-Series,8000,256.0,40.0,32.0,Android,Yes,Yes,No,2,Yes,Yes,54280
+17,Redmi Note 7 Pro,Xiaomi,Redmi Note 7 Pro,4000,6.3,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,48.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,9799
+18,Huawei Mate 20 Pro,Huawei,Mate 20 Pro,4200,6.39,Yes,1440,3120,Snapdragon 8 Gen-Series,6000,128.0,40.0,24.0,Android,Yes,Yes,Yes,2,Yes,Yes,63990
+20,OnePlus 6T,OnePlus,6T,3700,6.41,Yes,1080,2340,MediaTek Dimensity,6000,128.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,31999
+21,Apple iPhone XR,Apple,iPhone XR,2942,6.1,Yes,828,1792,Apple A-Series,3000,64.0,12.0,7.0,iOS,Yes,Yes,Yes,2,Yes,Yes,45499
+22,Apple iPhone XS Max,Apple,iPhone XS Max,2658,6.5,Yes,1242,2688,Apple A-Series,4000,64.0,12.0,7.0,iOS,Yes,Yes,Yes,2,Yes,Yes,69999
+23,Apple iPhone XS,Apple,iPhone XS,2658,5.8,Yes,1125,2436,Apple A-Series,4000,64.0,12.0,7.0,iOS,Yes,Yes,Yes,2,Yes,Yes,59999
+24,Google Pixel 3 XL,Google,Pixel 3 XL,3430,6.3,Yes,1440,2960,Google Tensor,4000,64.0,12.2,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,47990
+25,Google Pixel 3,Google,Pixel 3,2915,5.5,Yes,1080,2160,Google Tensor,4000,64.0,12.2,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,37999
+26,Asus ROG Phone,Asus,ROG Phone,4000,6.0,Yes,1080,2160,Snapdragon 8 Gen-Series,8000,128.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,69999
+27,Samsung Galaxy Note 9,Samsung,Galaxy Note 9,4000,6.4,Yes,1440,2960,Snapdragon 8 Gen-Series,6000,128.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,56999
+29,Asus ZenFone Max Pro M1,Asus,ZenFone Max Pro M1,5000,5.99,Yes,1080,2160,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,9990
+30,Huawei P20 Pro,Huawei,P20 Pro,4000,6.1,Yes,1080,2240,Snapdragon 8 Gen-Series,4000,64.0,40.0,24.0,Android,Yes,Yes,Yes,2,No,Yes,49990
+31,OnePlus 6,OnePlus,6,3300,6.28,Yes,1080,2280,MediaTek Dimensity,6000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,34999
+32,Asus ZenFone 5Z (ZS620KL),Asus,ZenFone 5Z (ZS620KL),3300,6.2,Yes,1080,2246,MediaTek Helio G-Series,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,18999
+33,Redmi Note 5 Pro,Xiaomi,Redmi Note 5 Pro,4000,5.99,Yes,1080,2160,MediaTek Helio G-Series,4000,64.0,12.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,9349
+34,Nokia 7 Plus,Nokia,7 Plus,3800,6.0,Yes,1080,2160,MediaTek Helio G-Series,4000,64.0,12.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,12000
+35,Samsung Galaxy S9+,Samsung,Galaxy S9+,3500,6.2,Yes,1440,2960,MediaTek Dimensity,6000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,29999
+36,Samsung Galaxy S9,Samsung,Galaxy S9,3000,5.8,Yes,1440,2960,MediaTek Dimensity,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,26999
+38,Samsung Galaxy Note 8,Samsung,Galaxy Note 8,3300,6.3,Yes,1440,2960,Snapdragon 8 Gen-Series,6000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,49999
+39,Apple iPhone 8,Apple,iPhone 8,1821,4.7,Yes,750,1334,Apple A-Series,2000,64.0,12.0,7.0,iOS,Yes,Yes,Yes,1,Yes,Yes,36999
+40,Apple iPhone 8 Plus,Apple,iPhone 8 Plus,2691,5.5,Yes,1080,1920,Apple A-Series,3000,64.0,12.0,7.0,iOS,Yes,Yes,Yes,1,Yes,Yes,47000
+41,Apple iPhone X,Apple,iPhone X,2716,5.8,Yes,1125,2436,Apple A-Series,3000,64.0,12.0,7.0,iOS,Yes,Yes,Yes,1,Yes,Yes,69999
+42,Motorola Moto Z2 Force,Motorola,Moto Z2 Force,2730,5.5,Yes,1440,2560,MediaTek Dimensity,6000,64.0,12.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,20999
+44,Nokia 8,Nokia,8,3090,5.3,Yes,1440,2560,MediaTek Helio G-Series,4000,64.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,14994
+45,Samsung Galaxy S8+,Samsung,Galaxy S8+,3500,6.2,Yes,1440,2960,MediaTek Dimensity,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,30000
+46,Samsung Galaxy S8,Samsung,Galaxy S8,3000,5.8,Yes,1440,2960,MediaTek Dimensity,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,26994
+48,OnePlus 3T,OnePlus,3T,3400,5.5,Yes,1080,1920,Snapdragon 6-series,6000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,19999
+49,Samsung Galaxy C9 Pro,Samsung,Galaxy C9 Pro,4000,6.0,Yes,1080,1920,MediaTek Helio G-Series,6000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,No,Yes,16999
+50,Google Pixel XL,Google,Pixel XL,3450,5.5,Yes,1440,2560,Snapdragon 6-series,4000,32.0,12.3,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,30990
+51,Apple iPhone 7 Plus,Apple,iPhone 7 Plus,2900,5.5,Yes,1080,1920,Apple A-Series,3000,32.0,12.0,7.0,iOS,Yes,Yes,Yes,1,Yes,Yes,34999
+52,Apple iPhone 7,Apple,iPhone 7,1960,4.7,Yes,750,1334,Apple A-Series,2000,32.0,12.0,7.0,iOS,Yes,Yes,Yes,1,Yes,Yes,27999
+54,OnePlus 3,OnePlus,3,3000,5.5,Yes,1080,1920,Snapdragon 6-series,6000,64.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,22999
+55,Asus ZenFone 3 Deluxe (ZS570KL),Asus,ZenFone 3 Deluxe (ZS570KL),3000,5.7,Yes,1080,1920,Snapdragon 6-series,6000,256.0,23.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,44999
+56,Xiaomi Mi 5,Xiaomi,Mi 5,3000,5.15,Yes,1080,1920,Snapdragon 6-series,3000,32.0,16.0,4.0,Android,Yes,Yes,Yes,2,Yes,Yes,24999
+57,Samsung Galaxy S7 Edge,Samsung,Galaxy S7 Edge,3600,5.5,Yes,1440,2560,MediaTek Dimensity,4000,32.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,39996
+58,Samsung Galaxy S7,Samsung,Galaxy S7,3000,5.1,Yes,1440,2560,MediaTek Dimensity,4000,32.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,23999
+59,Motorola Moto X Force,Motorola,Moto X Force,3760,5.4,Yes,1440,2560,MediaTek Helio G-Series,3000,32.0,21.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,6994
+60,Google Nexus 6P,Huawei,Google Nexus 6P,3450,5.7,Yes,1440,2560,Snapdragon 8 Gen-Series,3000,32.0,12.3,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,42998
+61,Apple iPhone 6s Plus,Apple,iPhone 6s Plus,2750,5.5,Yes,1080,1920,Apple A-Series,2000,16.0,12.0,5.0,iOS,Yes,Yes,Yes,1,Yes,Yes,25990
+63,Samsung Galaxy A8,Samsung,Galaxy A8,3050,5.7,Yes,1080,1920,MediaTek Helio G-Series,2000,32.0,16.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,7299
+64,Samsung Galaxy S6,Samsung,Galaxy S6,2550,5.1,Yes,1440,2560,MediaTek Dimensity,3000,32.0,16.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,25999
+66,Xiaomi Redmi Note,Xiaomi,Redmi Note,3100,5.5,Yes,720,1280,MediaTek Helio G-Series,2000,8.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,No,7999
+67,Realme C3,Realme,C3,5000,6.52,Yes,720,1600,MediaTek Helio G-Series,3000,32.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6999
+68,Poco X2,Poco,X2,4500,6.67,Yes,1080,2400,MediaTek Helio G-Series,6000,64.0,64.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,15999
+69,Samsung Galaxy S10 Lite,Samsung,Galaxy S10 Lite,4500,6.7,Yes,1080,2400,MediaTek Dimensity,8000,128.0,48.0,32.0,Android,Yes,Yes,Yes,1,No,No,39999
+70,Realme 5i,Realme,5i,5000,6.52,Yes,720,1600,MediaTek Helio G-Series,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+71,Samsung Galaxy Note 10 Lite,Samsung,Galaxy Note 10 Lite,4500,6.7,Yes,1080,2400,MediaTek Dimensity,6000,128.0,12.0,32.0,Android,Yes,Yes,Yes,1,No,No,38999
+72,Vivo V17,Vivo,V17,4500,6.44,Yes,1080,2400,MediaTek Dimensity,8000,128.0,48.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,21150
+73,Vivo U20,Vivo,U20,5000,6.53,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,10990
+74,Realme 5s,Realme,5s,5000,6.5,Yes,720,1600,MediaTek Helio G-Series,4000,64.0,48.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,9999
+75,Realme X2,Realme,X2,4000,6.4,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,64.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,16999
+76,Vivo V17 Pro,Vivo,V17 Pro,4100,6.44,Yes,1080,2400,MediaTek Dimensity,8000,128.0,48.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,26220
+78,Samsung Galaxy M30s,Samsung,Galaxy M30s,6000,6.4,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,12999
+79,Vivo Z1x,Vivo,Z1x,4500,6.38,Yes,1080,2340,MediaTek Helio G-Series,4000,128.0,48.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,15990
+80,Oppo Reno 2Z,Oppo,Reno 2Z,4000,6.53,Yes,1080,2340,MediaTek Dimensity,8000,256.0,48.0,16.0,Android,Yes,Yes,No,1,No,No,23100
+81,Realme XT,Realme,XT,4000,6.4,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,64.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,14999
+82,Redmi Note 8 Pro,Xiaomi,Redmi Note 8 Pro,4500,6.53,Yes,1080,2340,MediaTek Helio G-Series,6000,64.0,64.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,13999
+83,Nokia 7.2,Nokia,7.2,3500,6.3,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,48.0,20.0,Android,Yes,Yes,No,2,Yes,Yes,15377
+84,Samsung Galaxy A50s,Samsung,Galaxy A50s,4000,6.4,Yes,1080,2340,MediaTek Helio G-Series,4000,128.0,48.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,16650
+85,Realme 5 Pro,Realme,5 Pro,4035,6.3,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,11999
+86,Realme 5,Realme,5,5000,6.5,Yes,720,1600,MediaTek Helio G-Series,3000,32.0,12.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,8600
+87,Vivo Z1 Pro,Vivo,Z1 Pro,5000,6.53,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,16.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,12990
+88,Xiaomi Mi A3,Xiaomi,Mi A3,4030,6.08,Yes,720,1560,MediaTek Helio G-Series,4000,64.0,48.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,11845
+89,Asus 6Z,Asus,6Z,5000,6.4,Yes,1080,2340,MediaTek Dimensity,6000,64.0,48.0,48.0,Android,Yes,Yes,Yes,2,Yes,Yes,27999
+90,Samsung Galaxy M40,Samsung,Galaxy M40,3500,6.3,Yes,1080,2340,MediaTek Helio G-Series,6000,128.0,32.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,16879
+91,Redmi Note 7S,Xiaomi,Redmi Note 7S,4000,6.3,Yes,1080,2340,MediaTek Helio G-Series,3000,32.0,48.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,8649
+92,Motorola One Vision,Motorola,One Vision,3500,6.3,Yes,1080,2520,MediaTek Helio G-Series,4000,128.0,48.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,13690
+94,Oppo A9,Oppo,A9,4020,6.53,Yes,1080,2340,MediaTek Helio G-Series,4000,128.0,16.0,16.0,Android,Yes,Yes,No,2,Yes,Yes,11990
+95,Google Pixel 3a XL,Google,Pixel 3a XL,3700,6.0,Yes,1080,2160,Google Tensor,4000,64.0,12.2,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,34999
+96,Samsung Galaxy A70,Samsung,Galaxy A70,4500,6.7,Yes,1080,2400,MediaTek Dimensity,6000,128.0,32.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,22299
+98,OnePlus 7,OnePlus,7,3700,6.41,Yes,1080,2340,MediaTek Dimensity,6000,128.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,29999
+100,Vivo V15 Pro,Vivo,V15 Pro,3700,6.39,Yes,1080,2340,MediaTek Helio G-Series,6000,128.0,48.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,17973
+101,Redmi Note 7,Xiaomi,Redmi Note 7,4000,6.3,Yes,1080,2340,MediaTek Helio G-Series,3000,32.0,12.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,9699
+102,Xiaomi Redmi 7,Xiaomi,Redmi 7,4000,6.26,Yes,720,1520,MediaTek Helio G-Series,2000,16.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,7332
+103,Samsung Galaxy M20,Samsung,Galaxy M20,5000,6.3,Yes,1080,2340,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,No,Yes,Yes,2,Yes,Yes,9999
+104,Samsung Galaxy M30,Samsung,Galaxy M30,5000,6.4,Yes,1080,2340,MediaTek Helio G-Series,3000,32.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,9499
+106,Asus ZenFone Max Pro M2,Asus,ZenFone Max Pro M2,5000,6.26,Yes,1080,2280,MediaTek Helio G-Series,3000,32.0,12.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,11999
+107,Google Pixel 3a,Google,Pixel 3a,3000,5.6,Yes,1080,2220,Google Tensor,4000,64.0,12.2,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,30999
+108,Realme U1,Realme,U1,3500,6.3,Yes,1080,2340,MediaTek Helio G-Series,3000,32.0,13.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+110,Nokia 8.1,Nokia,8.1,3500,6.18,Yes,1080,2244,MediaTek Helio G-Series,4000,64.0,12.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,18000
+111,Samsung Galaxy A9 (2018),Samsung,Galaxy A9 (2018),3800,6.3,Yes,1080,2220,MediaTek Dimensity,6000,128.0,24.0,24.0,Android,Yes,Yes,Yes,2,Yes,Yes,22000
+112,Oppo K1,Oppo,K1,3600,6.41,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,16.0,25.0,Android,Yes,Yes,Yes,1,No,No,9990
+113,Nokia 7.1,Nokia,7.1,3060,5.84,Yes,1080,2280,MediaTek Helio G-Series,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,No,No,11900
+114,Realme 2 Pro,Realme,2 Pro,3500,6.3,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,11770
+115,Vivo V9 Pro,Vivo,V9 Pro,3260,6.3,Yes,1080,2280,MediaTek Helio G-Series,4000,64.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,16490
+116,Samsung Galaxy A7 (2018),Samsung,Galaxy A7 (2018),3300,6.0,Yes,1080,2220,MediaTek Helio G-Series,4000,64.0,24.0,24.0,Android,Yes,Yes,Yes,2,No,Yes,16490
+117,Xiaomi Redmi Note 6 Pro,Xiaomi,Redmi Note 6 Pro,4000,6.26,Yes,1080,2280,MediaTek Helio G-Series,4000,64.0,12.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,9580
+118,Vivo V11 Pro,Vivo,V11 Pro,3400,6.41,Yes,1080,2340,MediaTek Helio G-Series,6000,64.0,12.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,14990
+119,Oppo R17 Pro,Oppo,R17 Pro,3700,6.4,Yes,1080,2340,MediaTek Dimensity,8000,128.0,12.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,21299
+120,Nokia 5.1 Plus,Nokia,5.1 Plus,3060,5.86,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6999
+122,Poco F1,Poco,F1,4000,6.18,Yes,1080,2246,MediaTek Helio G-Series,6000,64.0,12.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,14990
+123,Nokia 6.1 Plus,Nokia,6.1 Plus,3060,5.8,Yes,1080,2280,MediaTek Helio G-Series,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+124,Vivo Nex,Vivo,Nex,4000,6.59,Yes,1080,2316,MediaTek Dimensity,8000,128.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,29999
+125,Oppo Find X,Oppo,Find X,3730,6.42,Yes,1080,2340,Snapdragon 8 Gen-Series,8000,256.0,16.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,59090
+127,Realme 1,Realme,1,3410,6.0,Yes,1080,2160,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,10299
+128,Xiaomi Mi A2,Xiaomi,Mi A2,3000,5.99,Yes,1080,2160,MediaTek Helio G-Series,4000,64.0,12.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,8990
+130,Oppo F7,Oppo,F7,3400,6.23,Yes,1080,2280,MediaTek Helio G-Series,4000,64.0,16.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,18990
+131,Vivo X21,Vivo,X21,3200,6.28,Yes,1080,2280,MediaTek Helio G-Series,6000,64.0,12.0,12.0,Android,Yes,Yes,Yes,2,Yes,Yes,18290
+132,Nokia 8 Sirocco,Nokia,8 Sirocco,3260,5.5,Yes,1440,2560,MediaTek Helio G-Series,6000,128.0,12.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,13999
+133,Infinix Hot S3,Infinix,Hot S3,4000,5.65,Yes,720,1440,MediaTek Helio G-Series,3000,32.0,13.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,9999
+134,Nokia 6.1,Nokia,6.1,3000,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8849
+136,Infinix Zero 5 Pro,Infinix,Zero 5 Pro,4350,5.98,Yes,1080,1920,MediaTek Helio G-Series,6000,128.0,12.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,15900
+137,Oppo F5,Oppo,F5,3200,6.0,Yes,1080,2160,MediaTek Helio G-Series,4000,32.0,16.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,10499
+138,OnePlus 5T,OnePlus,5T,3300,6.01,Yes,1080,2160,MediaTek Dimensity,6000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,28499
+140,Xiaomi Mi MIX 2,Xiaomi,Mi MIX 2,3400,5.99,Yes,1080,2160,MediaTek Dimensity,6000,64.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,29999
+142,Mi A1,Xiaomi,Mi A1,3080,5.5,Yes,1080,1920,MediaTek Helio G-Series,4000,32.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9999
+143,Sony Xperia XZ1,Sony,Xperia XZ1,2700,5.2,Yes,1080,1920,MediaTek Dimensity,4000,32.0,19.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,34990
+146,Moto G5S,Motorola,Moto G5S,3000,5.2,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,16.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9999
+147,Google Pixel 2 XL,Google,Pixel 2 XL,3520,6.0,Yes,1440,2880,Google Tensor,4000,64.0,12.2,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,12994
+148,Google Pixel 2,Google,Pixel 2,2700,5.0,Yes,1080,1920,Google Tensor,4000,64.0,12.2,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,9994
+149,Motorola Moto X4,Motorola,Moto X4,3000,5.2,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,12.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,12500
+150,Moto G5S Plus,Motorola,Moto G5S Plus,3000,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8500
+151,Redmi 5,Xiaomi,Redmi 5,3300,5.7,Yes,720,1440,MediaTek Helio G-Series,2000,16.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6499
+152,Redmi Note 5,Xiaomi,Redmi Note 5,4000,5.99,Yes,1080,2160,MediaTek Helio G-Series,3000,32.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8699
+154,Samsung Galaxy On Max,Samsung,Galaxy On Max,3300,5.7,Yes,1080,1920,MediaTek Helio G-Series,4000,32.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,9890
+155,Motorola Moto Z2 Play,Motorola,Moto Z2 Play,3000,5.5,Yes,1080,1920,MediaTek Helio G-Series,4000,64.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,10499
+157,Xiaomi Mi Max 2,Xiaomi,Mi Max 2,5300,6.44,Yes,1080,1920,MediaTek Helio G-Series,4000,32.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+159,OnePlus 5,OnePlus,5,3300,5.5,Yes,1080,1920,MediaTek Helio G-Series,6000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,17499
+160,Asus ZenFone Zoom S,Asus,ZenFone Zoom S,5000,5.5,Yes,1080,1920,MediaTek Dimensity,4000,64.0,12.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,26999
+163,Oppo F3 Plus,Oppo,F3 Plus,4000,6.0,Yes,1080,1920,MediaTek Helio G-Series,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,13990
+164,Sony Xperia XZ Premium,Sony,Xperia XZ Premium,3230,5.5,Yes,2160,3840,MediaTek Dimensity,4000,64.0,19.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,33500
+165,Motorola Moto G5 Plus,Motorola,Moto G5 Plus,3000,5.2,Yes,1080,1920,MediaTek Helio G-Series,3000,16.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,10900
+166,Asus ZenFone 3S Max,Asus,ZenFone 3S Max,5000,5.2,Yes,720,1280,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,No,2,Yes,Yes,14999
+167,Samsung Galaxy C7 Pro,Samsung,Galaxy C7 Pro,3300,5.7,Yes,1080,1920,MediaTek Helio,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,16999
+170,Asus ZenFone AR,Asus,ZenFone AR,3300,5.7,Yes,1440,2560,Snapdragon 6-series,8000,128.0,23.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,49999
+171,Xiaomi Redmi 4A,Xiaomi,Redmi 4A,3120,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6999
+172,Xiaomi Redmi 4,Xiaomi,Redmi 4,4100,5.0,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+177,Sony Xperia XZ,Sony,Xperia XZ,2900,5.2,Yes,1080,1920,Snapdragon 6-series,3000,64.0,23.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,11999
+178,Samsung Galaxy J7 Prime,Samsung,Galaxy J7 Prime,3300,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,16.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,15995
+179,Motorola Moto Z Play,Motorola,Moto Z Play,3510,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,16.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8990
+180,Xiaomi Redmi Note 4,Xiaomi,Redmi Note 4,4100,5.5,Yes,1080,1920,MediaTek Helio G-Series,2000,32.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9990
+181,Xiaomi Redmi 3S Prime,Xiaomi,Redmi 3S Prime,4100,5.0,Yes,720,1280,MediaTek Helio G-Series,3000,32.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8000
+182,Motorola Moto Z,Motorola,Moto Z,2600,5.5,Yes,1440,2560,Snapdragon 6-series,4000,64.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,11999
+183,Asus ZenFone 3 (ZE552KL),Asus,ZenFone 3 (ZE552KL),3000,5.5,Yes,1080,1920,MediaTek Helio G-Series,4000,64.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,14999
+185,Motorola Moto G4 Plus,Motorola,Moto G4 Plus,3000,5.5,Yes,1080,1920,MediaTek Helio G-Series,2000,16.0,16.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,5999
+187,Xiaomi Mi Max,Xiaomi,Mi Max,4850,6.44,Yes,1080,1920,Snapdragon 7-series,3000,32.0,16.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,11990
+191,Huawei P9,Huawei,P9,3000,5.2,Yes,1080,1920,MediaTek Dimensity,3000,32.0,12.0,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,39999
+192,Apple iPhone SE,Apple,iPhone SE,1624,4.0,Yes,640,1136,Apple A-Series,2000,16.0,12.0,1.2,iOS,Yes,Yes,Yes,1,Yes,Yes,16999
+194,Oppo F1,Oppo,F1,2500,5.0,Yes,720,1280,MediaTek Helio G-Series,3000,16.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+195,Samsung Galaxy A5 (2016),Samsung,Galaxy A5 (2016),2900,5.2,Yes,1080,1920,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,19990
+196,Xiaomi Redmi Note 3,Xiaomi,Redmi Note 3,4050,5.5,Yes,1080,1920,Snapdragon 7-series,2000,16.0,16.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6899
+200,Apple iPhone 6s,Apple,iPhone 6s,1715,4.7,Yes,750,1334,Apple A-Series,2000,16.0,12.0,5.0,iOS,Yes,Yes,Yes,1,Yes,Yes,22999
+203,Samsung Galaxy S6 Edge+,Samsung,Galaxy S6 Edge+,3000,5.7,Yes,1440,2560,MediaTek Helio G-Series,4000,32.0,16.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,17999
+204,Samsung Galaxy Note 5,Samsung,Galaxy Note 5,3000,5.7,Yes,1440,2560,MediaTek Helio G-Series,4000,32.0,16.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,14999
+205,Motorola Moto X Play,Motorola,Moto X Play,3630,5.5,Yes,1080,1920,MediaTek Helio G-Series,2000,16.0,21.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,7990
+206,Motorola Moto G (Gen 3),Motorola,Moto G (Gen 3),2470,5.0,Yes,720,1280,Snapdragon 6-series,1000,8.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,10999
+208,Asus ZenFone Selfie,Asus,ZenFone Selfie,3000,5.5,Yes,1080,1920,MediaTek Helio G-Series,2000,16.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,14999
+210,Xiaomi Mi 4i,Xiaomi,Mi 4i,3120,5.0,Yes,1080,1920,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,12999
+212,Motorola Moto Turbo,Motorola,Moto Turbo,3900,5.2,Yes,1440,2560,Snapdragon 6-series,3000,64.0,21.0,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,31999
+215,Samsung Galaxy S6 Edge,Samsung,Galaxy S6 Edge,2600,5.1,Yes,1440,2560,MediaTek Dimensity,3000,32.0,16.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,25999
+219,Google Nexus 6,Motorola,Google Nexus 6,3220,5.96,Yes,1440,2560,Snapdragon 6-series,3000,32.0,13.0,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,13490
+222,Apple iPhone 6 Plus,Apple,iPhone 6 Plus,2915,5.5,Yes,1080,1920,Apple A-Series,1000,16.0,8.0,1.2,iOS,Yes,Yes,Yes,1,Yes,Yes,23999
+223,Apple iPhone 6,Apple,iPhone 6,1810,4.7,Yes,750,1334,Apple A-Series,1000,16.0,8.0,1.2,iOS,Yes,Yes,Yes,1,Yes,Yes,15999
+224,Motorola Moto X (Gen 2),Motorola,Moto X (Gen 2),2300,5.2,Yes,1080,1920,Snapdragon 6-series,2000,16.0,13.0,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,23999
+225,Motorola Moto G (Gen 2),Motorola,Moto G (Gen 2),2070,5.0,Yes,720,1280,Snapdragon 6-series,1000,16.0,8.0,2.0,Android,Yes,Yes,Yes,2,Yes,No,13500
+226,Sony Xperia Z3 Compact,Sony,Xperia Z3 Compact,2600,4.6,Yes,720,1280,Snapdragon 6-series,2000,16.0,20.7,2.2,Android,Yes,Yes,Yes,1,Yes,Yes,38990
+227,Samsung Galaxy Note 4,Samsung,Galaxy Note 4,3220,5.7,Yes,1440,2560,Snapdragon 6-series,3000,32.0,16.0,3.7,Android,Yes,Yes,Yes,1,Yes,Yes,27900
+228,Samsung Galaxy Note Edge,Samsung,Galaxy Note Edge,3000,5.6,Yes,1600,2560,Snapdragon 6-series,3000,32.0,16.0,3.7,Android,Yes,Yes,Yes,1,Yes,Yes,29950
+229,Xiaomi Mi 4,Xiaomi,Mi 4,3080,5.0,Yes,1080,1920,Snapdragon 6-series,3000,16.0,13.0,8.0,Android,Yes,Yes,Yes,1,Yes,No,7987
+231,OnePlus One,OnePlus,One,3100,5.5,Yes,1080,1920,Snapdragon 6-series,3000,16.0,13.0,5.0,Cyanogen,Yes,Yes,Yes,1,Yes,Yes,21999
+232,Samsung Galaxy S5,Samsung,Galaxy S5,2800,5.1,Yes,1080,1920,MediaTek Dimensity,2000,16.0,16.0,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,33999
+233,Sony Xperia Z2,Sony,Xperia Z2,3200,5.2,Yes,1080,1920,Snapdragon 6-series,3000,16.0,20.7,2.2,Android,Yes,Yes,Yes,1,Yes,Yes,35990
+234,Sony Xperia Z1 Compact,Sony,Xperia Z1 Compact,2300,4.3,Yes,720,1280,Snapdragon 6-series,2000,16.0,20.7,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,11999
+236,Samsung Galaxy Grand 2,Samsung,Galaxy Grand 2,2600,5.2,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,1.9,Android,Yes,Yes,Yes,2,Yes,Yes,15999
+237,Motorola Moto G,Motorola,Moto G,2070,4.5,Yes,720,1280,Snapdragon 6-series,1000,8.0,5.0,1.3,Android,Yes,Yes,Yes,2,Yes,No,9999
+239,Nokia Lumia 1520,Nokia,Lumia 1520,3400,6.0,Yes,1080,1920,Snapdragon 6-series,2000,32.0,20.0,1.2,Windows,Yes,Yes,Yes,1,Yes,Yes,34990
+240,Apple iPhone 5c,Apple,iPhone 5c,1507,4.0,Yes,640,1136,Apple A-Series,1000,8.0,8.0,1.2,iOS,Yes,Yes,Yes,1,Yes,Yes,8499
+241,Xiaomi Mi 3,Xiaomi,Mi 3,3050,5.0,Yes,1080,1920,Snapdragon 6-series,2000,16.0,13.0,2.0,Android,Yes,Yes,Yes,1,Yes,No,13999
+242,Samsung Galaxy Note 3,Samsung,Galaxy Note 3,3200,5.7,Yes,1080,1920,Snapdragon 8 Gen-Series,3000,32.0,13.0,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,50650
+243,Sony Xperia Z1,Sony,Xperia Z1,3000,5.0,Yes,1080,1920,MediaTek Helio,2000,16.0,20.7,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,56699
+245,Motorola Moto X,Motorola,Moto X,2200,4.7,Yes,720,1280,MediaTek Helio,2000,16.0,10.0,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,15000
+246,Sony Xperia Z,Sony,Xperia Z,2330,5.0,Yes,1080,1920,Snapdragon 6-series,2000,16.0,13.1,2.2,Android,Yes,Yes,Yes,1,Yes,Yes,32490
+247,Samsung Galaxy S III,Samsung,Galaxy S III,2100,4.8,Yes,720,1280,Snapdragon 6-series,1000,16.0,8.0,1.9,Android,Yes,Yes,Yes,1,Yes,Yes,5999
+248,Samsung Galaxy S4,Samsung,Galaxy S4,2600,5.0,Yes,1080,1920,Snapdragon 8 Gen-Series,2000,16.0,13.0,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,57915
+249,Nokia Lumia 920,Nokia,Lumia 920,2000,4.5,Yes,768,1280,MediaTek Helio,1000,32.0,8.7,1.3,Windows,Yes,Yes,Yes,1,Yes,No,8999
+250,Oppo F15,Oppo,F15,4000,6.4,Yes,1080,2400,MediaTek Helio G-Series,8000,128.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,18690
+251,Vivo S1 Pro,Vivo,S1 Pro,4500,6.38,Yes,1080,2340,MediaTek Helio G-Series,8000,128.0,48.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,18599
+252,Motorola Moto G8 Plus,Motorola,Moto G8 Plus,4000,6.3,Yes,1080,2280,MediaTek Helio G-Series,4000,64.0,48.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,12999
+253,Motorola One Macro,Motorola,One Macro,4000,6.2,Yes,720,1520,MediaTek Helio G-Series,4000,64.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+254,Vivo U10,Vivo,U10,5000,6.35,Yes,720,1544,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8990
+255,Redmi 8A,Xiaomi,Redmi 8A,5000,6.22,Yes,720,1520,MediaTek Helio G-Series,2000,32.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6499
+256,Oppo A9 2020,Oppo,A9 2020,5000,6.5,Yes,720,1600,MediaTek Helio G-Series,4000,128.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,14730
+257,Samsung Galaxy M10s,Samsung,Galaxy M10s,4000,6.4,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8499
+258,Infinix Hot 8,Infinix,Hot 8,5000,6.52,Yes,720,1600,MediaTek Helio G-Series,4000,64.0,13.0,8.0,Android,Yes,Yes,Yes,2,No,No,8000
+259,Redmi Note 8,Xiaomi,Redmi Note 8,4000,6.3,Yes,1080,2280,MediaTek Helio G-Series,3000,32.0,48.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,9195
+260,Redmi 8,Xiaomi,Redmi 8,5000,6.22,Yes,720,1520,MediaTek Helio G-Series,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,7999
+261,Realme 3i,Realme,3i,4230,6.2,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,6999
+262,Infinix Hot 7,Infinix,Hot 7,4000,6.19,Yes,720,1500,MediaTek Helio G-Series,4000,64.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,9990
+264,Motorola One Action,Motorola,One Action,3500,6.3,Yes,1080,2520,MediaTek Helio G-Series,4000,128.0,12.0,12.0,Android,Yes,Yes,Yes,2,Yes,Yes,9999
+266,Infinix Hot 7 Pro,Infinix,Hot 7 Pro,4000,6.19,Yes,720,1500,MediaTek Helio G-Series,6000,64.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,10999
+267,Redmi 7A,Xiaomi,Redmi 7A,4000,5.45,Yes,720,1440,MediaTek Helio G-Series,2000,16.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,5499
+268,Infinix S4,Infinix,S4,4000,6.21,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,13.0,32.0,Android,Yes,Yes,Yes,2,No,No,7999
+269,Vivo Y17,Vivo,Y17,5000,6.35,Yes,720,1544,MediaTek Helio G-Series,4000,128.0,13.0,20.0,Android,Yes,Yes,Yes,2,No,No,11490
+270,Infinix Smart 3 Plus,Infinix,Smart 3 Plus,3500,6.21,Yes,720,1520,Snapdragon 6-series,2000,32.0,13.0,8.0,Android,Yes,Yes,No,2,No,No,6999
+271,Oppo A1k,Oppo,A1k,4000,6.1,Yes,720,1560,MediaTek Helio G-Series,2000,32.0,8.0,5.0,Android,Yes,Yes,No,2,No,No,6670
+272,Oppo A5s,Oppo,A5s,4230,6.2,Yes,1520,720,MediaTek Helio G-Series,2000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,7935
+273,Xiaomi Redmi Y3,Xiaomi,Redmi Y3,4000,6.26,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,12.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,7999
+274,Realme C2,Realme,C2,4000,6.1,Yes,720,1560,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,5999
+276,Vivo S1,Vivo,S1,4500,6.38,Yes,1080,2340,MediaTek Helio G-Series,4000,128.0,16.0,32.0,Android,Yes,Yes,Yes,2,No,No,14979
+277,Realme 3,Realme,3,4230,6.2,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,8490
+278,Vivo V15,Vivo,V15,4000,6.53,Yes,1080,2340,MediaTek Helio G-Series,6000,64.0,12.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,14990
+279,Redmi Go,Xiaomi,Redmi Go,3000,5.0,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,4499
+281,Asus ZenFone Max M2,Asus,ZenFone Max M2,4000,6.26,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,7499
+282,Infinix Note 5 Stylus,Infinix,Note 5 Stylus,4000,5.93,Yes,1080,2160,MediaTek Helio G-Series,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,1,No,No,15999
+283,Infinix Hot S3X,Infinix,Hot S3X,4000,6.2,Yes,720,1500,MediaTek Helio G-Series,3000,32.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,10999
+284,Asus ZenFone Lite L1 (ZA551KL),Asus,ZenFone Lite L1 (ZA551KL),3000,5.45,Yes,720,1440,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,4999
+285,Asus ZenFone Max M1 (ZB556KL),Asus,ZenFone Max M1 (ZB556KL),4000,5.45,Yes,720,1440,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,No,2,Yes,Yes,5999
+287,Nokia 3.1 Plus,Nokia,3.1 Plus,3500,6.0,Yes,720,1440,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6850
+290,Realme C1,Realme,C1,4230,6.2,Yes,720,1520,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,No,1,No,No,7990
+292,Realme 2,Realme,2,4230,6.2,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8890
+293,Infinix Note 5,Infinix,Note 5,4500,5.99,Yes,1080,2160,MediaTek Helio G-Series,3000,32.0,12.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,5850
+294,Oppo F9 Pro,Oppo,F9 Pro,3500,6.3,Yes,1080,2340,MediaTek Helio G-Series,6000,64.0,16.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,17990
+295,Oppo F9,Oppo,F9,3500,6.3,Yes,1080,2340,MediaTek Helio G-Series,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,11994
+297,Huawei Nova 3i,Huawei,Nova 3i,3340,6.3,Yes,1080,2340,MediaTek Dimensity,4000,128.0,16.0,24.0,Android,Yes,Yes,Yes,2,Yes,Yes,21999
+298,Huawei Nova 3,Huawei,Nova 3,3750,6.3,Yes,1080,2340,MediaTek Helio G-Series,6000,128.0,16.0,24.0,Android,Yes,Yes,Yes,2,Yes,Yes,15999
+299,Xiaomi Redmi 6 Pro,Xiaomi,Redmi 6 Pro,4000,5.84,Yes,1080,2280,MediaTek Helio G-Series,3000,32.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8290
+300,Xiaomi Redmi 6A,Xiaomi,Redmi 6A,3000,5.45,Yes,720,1440,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,5699
+301,Xiaomi Redmi Y2,Xiaomi,Redmi Y2,3080,5.99,Yes,720,1440,MediaTek Helio G-Series,3000,32.0,12.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,7999
+302,Tecno Camon iClick,Tecno,Camon iClick,3750,6.0,Yes,720,1440,MediaTek Helio G-Series,4000,64.0,16.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,7420
+303,Redmi 6,Xiaomi,Redmi 6,3000,5.45,Yes,720,1440,MediaTek Helio G-Series,3000,32.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,7180
+304,Samsung Galaxy J8,Samsung,Galaxy J8,3500,6.0,Yes,720,1440,MediaTek Helio G-Series,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,15499
+305,Samsung Galaxy J6,Samsung,Galaxy J6,3000,5.6,Yes,720,1480,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,9490
+306,Samsung Galaxy A6+,Samsung,Galaxy A6+,3500,6.0,Yes,1080,2220,MediaTek Helio G-Series,4000,64.0,16.0,24.0,Android,Yes,Yes,Yes,1,No,No,15999
+307,Moto E5 Plus,Motorola,Moto E5 Plus,5000,6.0,Yes,720,1440,MediaTek Helio G-Series,3000,32.0,12.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9399
+311,Huawei P20 Lite,Huawei,P20 Lite,3000,5.84,Yes,1080,2280,MediaTek Helio G-Series,4000,64.0,16.0,24.0,Android,Yes,Yes,Yes,2,Yes,Yes,12800
+312,Vivo V9,Vivo,V9,3260,6.3,Yes,1080,2280,MediaTek Helio G-Series,4000,64.0,16.0,24.0,Android,Yes,Yes,Yes,2,Yes,Yes,13740
+313,Moto G6 Play,Motorola,Moto G6 Play,4000,5.7,Yes,720,1440,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,No,2,No,Yes,8049
+315,Moto G6,Motorola,Moto G6,3000,5.7,Yes,1080,2160,MediaTek Helio G-Series,3000,32.0,12.0,16.0,Android,Yes,Yes,No,2,Yes,Yes,10499
+317,Oppo A83,Oppo,A83,3180,5.7,Yes,720,1440,MediaTek Helio G-Series,2000,16.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6799
+321,Samsung Galaxy A8+ (2018),Samsung,Galaxy A8+ (2018),3500,6.0,Yes,1080,2220,MediaTek Helio G-Series,6000,64.0,16.0,16.0,Android,Yes,Yes,Yes,1,No,No,16900
+323,Vivo V7,Vivo,V7,3000,5.7,Yes,720,1440,MediaTek Helio G-Series,4000,32.0,16.0,24.0,Android,Yes,Yes,Yes,2,Yes,Yes,13990
+324,Redmi Y1,Xiaomi,Redmi Y1,3080,5.5,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,8490
+325,Redmi 5A,Xiaomi,Redmi 5A,3000,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,7199
+329,Vivo V7+,Vivo,V7+,3225,5.99,Yes,720,1440,MediaTek Helio G-Series,4000,64.0,16.0,24.0,Android,Yes,Yes,Yes,2,Yes,Yes,10990
+330,Asus ZenFone 4 Selfie Pro,Asus,ZenFone 4 Selfie Pro,3000,5.5,Yes,1080,1920,MediaTek Dimensity,4000,64.0,16.0,12.0,Android,Yes,Yes,Yes,2,Yes,Yes,25999
+332,Oppo F3,Oppo,F3,3200,5.5,Yes,1080,1920,MediaTek Helio G-Series,4000,64.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,11990
+334,Vivo V5s,Vivo,V5s,3000,5.5,Yes,720,1280,MediaTek Helio G-Series,4000,64.0,13.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,12990
+341,Sony Xperia XA1 Ultra,Sony,Xperia XA1 Ultra,2700,6.0,Yes,1080,1920,MediaTek Helio G-Series,4000,64.0,23.0,16.0,Android,Yes,Yes,Yes,2,No,Yes,5994
+342,Sony Xperia XZs,Sony,Xperia XZs,2900,5.2,Yes,1080,1920,Snapdragon 6-series,4000,32.0,19.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,29990
+344,Motorola Moto G5,Motorola,Moto G5,2800,5.0,Yes,1080,1920,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,5450
+346,Vivo V5 Plus,Vivo,V5 Plus,3055,5.5,Yes,1080,1920,MediaTek Helio G-Series,4000,64.0,16.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,12500
+347,Nokia 6,Nokia,6,3000,5.5,Yes,1080,1920,MediaTek Helio G-Series,2000,16.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,7250
+348,Samsung Galaxy A7 (2017),Samsung,Galaxy A7 (2017),3600,5.7,Yes,1080,1920,MediaTek Dimensity,3000,32.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,25900
+349,Samsung Galaxy A5 (2017),Samsung,Galaxy A5 (2017),3000,5.2,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,18999
+351,Oppo A57,Oppo,A57,2900,5.2,Yes,720,1280,MediaTek Helio G-Series,3000,32.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,12000
+352,Vivo V5,Vivo,V5,3000,5.5,Yes,720,1280,MediaTek Helio G-Series,4000,32.0,13.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,16541
+353,Asus ZenFone 3 Max (ZC553KL),Asus,ZenFone 3 Max (ZC553KL),4100,5.5,Yes,1080,1920,MediaTek Helio G-Series,2000,32.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8599
+362,Oppo F1s,Oppo,F1s,3075,5.5,Yes,720,1280,MediaTek Helio G-Series,3000,32.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,15990
+364,Asus ZenFone 3 Laser,Asus,ZenFone 3 Laser,3000,5.5,Yes,1080,1920,MediaTek Helio G-Series,4000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,5499
+369,Vivo V3Max,Vivo,V3Max,3000,5.5,Yes,1080,1920,MediaTek Helio G-Series,4000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,17979
+370,Oppo F1 Plus,Oppo,F1 Plus,2850,5.5,Yes,1080,1920,MediaTek Helio G-Series,4000,64.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,17990
+384,Motorola Moto G Turbo Edition,Motorola,Moto G Turbo Edition,2470,5.0,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,16999
+390,Sony Xperia Z5 Dual,Sony,Xperia Z5 Dual,2900,5.2,Yes,1080,1920,Snapdragon 8 Gen-Series,3000,32.0,23.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,45999
+392,Xiaomi Redmi 2 Prime,Xiaomi,Redmi 2 Prime,2200,4.7,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,2.0,Android,Yes,Yes,Yes,2,Yes,Yes,6999
+393,Asus ZenFone Max,Asus,ZenFone Max,5000,5.5,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,4999
+394,Asus ZenFone 2 Deluxe,Asus,ZenFone 2 Deluxe,3000,5.5,Yes,1080,1920,Snapdragon 6-series,4000,64.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,16999
+396,Asus ZenFone 2 Laser (ZE550KL),Asus,ZenFone 2 Laser (ZE550KL),3000,5.5,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,12999
+397,Motorola Moto X Style,Motorola,Moto X Style,3000,5.7,Yes,1440,2560,Snapdragon 7-series,3000,16.0,21.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,20999
+406,Motorola Moto E (Gen 2),Motorola,Moto E (Gen 2),2390,4.5,Yes,540,960,Snapdragon 6-series,1000,8.0,5.0,0.3,Android,Yes,Yes,Yes,1,Yes,No,4999
+409,Asus ZenFone Zoom,Asus,ZenFone Zoom,3000,5.5,Yes,1080,1920,Snapdragon 6-series,4000,64.0,13.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,15999
+410,Xiaomi Redmi 2,Xiaomi,Redmi 2,2200,4.7,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,2.0,Android,Yes,Yes,Yes,2,Yes,Yes,5399
+412,Vivo Y15,Vivo,Y15,1900,4.5,Yes,480,854,Snapdragon 6-series,512,4.0,5.0,2.0,Android,Yes,Yes,Yes,2,Yes,No,6539
+421,Nokia Lumia 830,Nokia,Lumia 830,2200,5.0,Yes,720,1280,Snapdragon 6-series,1000,16.0,10.0,0.9,Windows,Yes,Yes,Yes,1,Yes,Yes,19999
+423,Samsung Galaxy Alpha,Samsung,Galaxy Alpha,1860,4.7,Yes,720,1280,MediaTek Helio G-Series,2000,32.0,12.0,2.1,Android,Yes,Yes,Yes,1,Yes,Yes,9999
+426,Xiaomi Redmi 1S,Xiaomi,Redmi 1S,2000,4.7,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,1.6,Android,Yes,Yes,Yes,2,Yes,No,5999
+428,Oppo N1 Mini,Oppo,N1 Mini,2140,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,0.0,Android,Yes,Yes,Yes,1,Yes,Yes,9990
+431,Motorola Moto E,Motorola,Moto E,1980,4.3,Yes,540,960,MediaTek Helio,1000,4.0,5.0,0.0,Android,Yes,Yes,Yes,2,Yes,No,4999
+432,Oppo R1,Oppo,R1,2410,5.0,Yes,720,1280,Snapdragon 6-series,1000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,No,11735
+436,Nokia X Dual SIM,Nokia,X Dual SIM,1500,4.0,Yes,480,800,MediaTek Helio,512,4.0,3.0,0.0,Cyanogen,Yes,Yes,Yes,2,Yes,No,7999
+441,Samsung Galaxy Note 3 Neo,Samsung,Galaxy Note 3 Neo,3100,5.5,Yes,720,1280,Snapdragon 7-series,2000,16.0,8.0,2.0,Android,Yes,Yes,Yes,1,Yes,Yes,11250
+442,Asus ZenFone 6,Asus,ZenFone 6,3300,6.0,Yes,720,1280,MediaTek Helio,2000,16.0,13.0,2.0,Android,Yes,Yes,Yes,2,Yes,No,8891
+443,Nokia Asha 502,Nokia,Asha 502,1010,3.0,Yes,240,320,MediaTek Helio,64,0.064,5.0,0.0,Cyanogen,Yes,Yes,No,2,No,No,3499
+444,Nokia Lumia 1020,Nokia,Lumia 1020,2000,4.5,Yes,768,1280,MediaTek Helio,2000,32.0,41.0,1.2,Windows,Yes,Yes,Yes,1,Yes,Yes,10990
+452,Sony Xperia U,Sony,Xperia U,1320,3.5,Yes,480,854,MediaTek Helio,512,8.0,5.0,0.3,Android,Yes,Yes,Yes,1,Yes,No,4990
+453,Sony Xperia SP,Sony,Xperia SP,2370,4.6,Yes,720,1280,MediaTek Helio,1000,8.0,8.0,0.3,Android,Yes,Yes,Yes,1,Yes,Yes,21490
+454,Samsung Galaxy Y Pro Duos,Samsung,Galaxy Y Pro Duos,1350,2.6,Yes,240,320,MediaTek Helio,384,0.16,3.2,0.3,Android,Yes,Yes,Yes,2,Yes,No,5555
+455,Samsung Galaxy Mega 5.8,Samsung,Galaxy Mega 5.8,2600,5.8,Yes,540,960,MediaTek Helio,1000,8.0,8.0,1.9,Android,Yes,Yes,Yes,2,Yes,No,6999
+456,Nokia Lumia 620,Nokia,Lumia 620,1300,3.8,Yes,480,800,MediaTek Helio,512,8.0,5.0,0.3,Windows,Yes,Yes,Yes,1,Yes,No,4999
+457,Nokia Lumia 820,Nokia,Lumia 820,1650,4.3,Yes,480,800,MediaTek Helio,1000,8.0,8.0,0.3,Windows,Yes,Yes,Yes,1,Yes,No,19660
+461,Infinix S5 Lite,Infinix,S5 Lite,4000,6.5,Yes,720,1600,MediaTek Helio G-Series,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+462,Infinix S5,Infinix,S5,4000,6.6,Yes,720,1600,MediaTek Helio G-Series,4000,64.0,16.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+463,Moto E6s,Motorola,Moto E6s,3000,6.1,Yes,720,1560,MediaTek Helio G-Series,4000,64.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6999
+464,Tecno Camon i4,Tecno,Camon i4,3500,6.2,Yes,720,1520,Snapdragon 6-series,2000,32.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,6933
+465,Nokia 4.2,Nokia,4.2,3000,5.71,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,1,No,No,7999
+466,Nokia 3.2,Nokia,3.2,4000,6.26,Yes,720,1520,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,1,No,No,6690
+467,Samsung Galaxy M10,Samsung,Galaxy M10,3400,6.22,Yes,720,1520,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6999
+470,Samsung Galaxy J6+,Samsung,Galaxy J6+,3300,6.0,Yes,720,1480,Snapdragon 6-series,4000,64.0,13.0,8.0,Android,Yes,Yes,Yes,1,No,No,11999
+471,Samsung Galaxy J4+,Samsung,Galaxy J4+,3300,6.0,Yes,720,1480,Snapdragon 6-series,2000,32.0,13.0,5.0,Android,Yes,Yes,Yes,1,No,No,9499
+472,Samsung Galaxy J2 Core,Samsung,Galaxy J2 Core,2600,5.0,Yes,540,960,Snapdragon 6-series,1000,8.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6190
+475,Infinix Smart 2,Infinix,Smart 2,3050,5.45,Yes,720,1440,Snapdragon 6-series,2000,16.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,3999
+476,Infinix Hot 6 Pro,Infinix,Hot 6 Pro,4000,5.99,Yes,720,1440,Snapdragon 6-series,3000,32.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+481,Nokia 1,Nokia,1,2150,4.5,Yes,480,854,Snapdragon 6-series,1000,8.0,5.0,2.0,Android,Yes,Yes,Yes,2,Yes,Yes,4672
+482,Tecno Camon i,Tecno,Camon i,3050,5.65,Yes,720,1440,Snapdragon 6-series,3000,32.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,5930
+484,Samsung Galaxy On7 Prime,Samsung,Galaxy On7 Prime,3300,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,10990
+499,Tecno i7,Tecno,i7,4000,5.5,Yes,1080,1920,MediaTek Helio G-Series,4000,32.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,8966
+501,Vivo Y66,Vivo,Y66,3000,5.5,Yes,720,1280,MediaTek Helio G-Series,3000,32.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,10999
+503,Vivo Y55s,Vivo,Y55s,2730,5.2,Yes,1280,720,Snapdragon 6-series,3000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,10990
+504,Nokia 3,Nokia,3,2630,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6900
+512,Vivo V3,Vivo,V3,2550,5.0,Yes,720,1280,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,14980
+524,Vivo V1Max,Vivo,V1Max,2720,5.5,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,13000
+532,Sony Xperia Z3+,Sony,Xperia Z3+,2930,5.2,Yes,1080,1920,MediaTek Dimensity,3000,32.0,20.7,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,34915
+542,Asus ZenFone C (ZC451CG),Asus,ZenFone C (ZC451CG),2100,4.5,Yes,480,854,MediaTek Helio,1000,8.0,5.0,0.3,Android,Yes,Yes,No,2,Yes,No,5499
+561,Sony Xperia T3,Sony,Xperia T3,2500,5.3,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,1.1,Android,Yes,Yes,Yes,1,Yes,Yes,18490
+573,Nokia Lumia 525,Nokia,Lumia 525,1430,4.0,Yes,480,800,MediaTek Helio,1000,8.0,5.0,0.0,Windows,Yes,Yes,Yes,1,Yes,No,7500
+576,Nokia Lumia 1320,Nokia,Lumia 1320,3400,6.0,Yes,720,1280,MediaTek Helio,1000,8.0,5.0,0.3,Windows,Yes,Yes,Yes,1,Yes,Yes,9960
+580,Nokia Lumia 625,Nokia,Lumia 625,2000,4.7,Yes,480,800,MediaTek Helio,512,8.0,5.0,0.3,Windows,Yes,Yes,Yes,1,Yes,Yes,4999
+583,Samsung Galaxy S4 Zoom,Samsung,Galaxy S4 Zoom,2330,4.3,Yes,560,960,MediaTek Helio,1000,8.0,16.0,1.9,Android,Yes,Yes,Yes,1,Yes,Yes,15990
+585,Samsung Galaxy Pocket,Samsung,Galaxy Pocket,1200,2.8,Yes,240,320,MediaTek Helio,289,3.0,2.0,0.0,Android,Yes,Yes,Yes,1,Yes,No,3190
+586,Samsung Galaxy Grand Duos,Samsung,Galaxy Grand Duos,2100,5.0,Yes,480,800,MediaTek Helio,1000,8.0,8.0,2.0,Android,Yes,Yes,Yes,2,Yes,No,8999
+587,Nokia Asha 501,Nokia,Asha 501,1200,3.0,Yes,240,320,MediaTek Helio,64,0.128,3.2,0.0,Cyanogen,Yes,Yes,No,2,No,No,4999
+588,Nokia Lumia 610,Nokia,Lumia 610,1300,3.7,Yes,480,800,MediaTek Helio,256,8.0,5.0,0.0,Windows,Yes,Yes,Yes,1,Yes,No,4990
+589,Nokia Lumia 520,Nokia,Lumia 520,1430,4.0,Yes,480,800,MediaTek Helio,512,8.0,5.0,0.0,Windows,Yes,Yes,Yes,1,Yes,No,3850
+601,Asus ZenFone Live,Asus,ZenFone Live,2650,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,4599
+613,Samsung Galaxy S20+,Samsung,Galaxy S20+,4500,6.7,Yes,1440,3200,Snapdragon 8 Gen-Series,8000,128.0,12.0,10.0,Android,Yes,Yes,Yes,2,Yes,Yes,73999
+614,Samsung Galaxy S20 Ultra,Samsung,Galaxy S20 Ultra,5000,6.9,Yes,1440,3200,Snapdragon 8 Gen-Series,12000,128.0,108.0,40.0,Android,Yes,Yes,Yes,2,Yes,Yes,92999
+615,Redmi 8A Dual,Xiaomi,Redmi 8A Dual,5000,6.22,Yes,720,1520,MediaTek Helio G-Series,2000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6499
+617,Samsung Galaxy Z Flip,Samsung,Galaxy Z Flip,3300,6.7,Yes,1080,2636,Snapdragon 8 Gen-Series,8000,256.0,12.0,10.0,Android,Yes,Yes,Yes,1,No,No,174990
+618,Samsung Galaxy S20,Samsung,Galaxy S20,4000,6.2,Yes,1440,3200,Snapdragon 8 Gen-Series,8000,128.0,12.0,10.0,Android,Yes,Yes,Yes,2,Yes,Yes,66999
+620,Nokia 2.3,Nokia,2.3,4000,6.2,Yes,720,1520,Snapdragon 6-series,2000,32.0,13.0,5.0,Android,Yes,Yes,No,2,Yes,Yes,7149
+621,Tecno Spark Power,Tecno,Spark Power,6000,6.35,Yes,720,1548,MediaTek Helio G-Series,4000,64.0,13.0,13.0,Android,Yes,Yes,No,2,Yes,Yes,8499
+622,Vivo Y19,Vivo,Y19,5000,6.53,Yes,1080,2340,MediaTek Helio G-Series,4000,128.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,13990
+624,Tecno Camon 12 Air,Tecno,Camon 12 Air,4000,6.55,Yes,720,1600,MediaTek Helio G-Series,4000,64.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,9960
+626,Google Pixel 4 XL,Google,Pixel 4 XL,3700,6.3,Yes,1440,3040,Google Tensor,6000,64.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,83900
+627,Google Pixel 4,Google,Pixel 4,2800,5.7,Yes,1080,2280,Google Tensor,6000,64.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,69500
+629,Samsung Galaxy A70s,Samsung,Galaxy A70s,4500,6.7,Yes,1080,2400,MediaTek Dimensity,6000,128.0,64.0,32.0,Android,Yes,Yes,Yes,1,No,No,25999
+630,iPhone 11 Pro,Apple,iPhone 11 Pro,3046,5.8,Yes,1125,2436,Apple A-Series,4000,64.0,12.0,12.0,iOS,Yes,Yes,Yes,2,Yes,Yes,96900
+631,Samsung Galaxy A20s,Samsung,Galaxy A20s,4000,6.5,Yes,720,1560,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,10999
+632,Oppo Reno 2F,Oppo,Reno 2F,4000,6.53,Yes,1080,2340,MediaTek Dimensity,8000,128.0,48.0,16.0,Android,Yes,Yes,No,1,No,No,20900
+633,Samsung Galaxy A30s,Samsung,Galaxy A30s,4000,6.4,Yes,720,1560,MediaTek Helio G-Series,4000,64.0,25.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,13980
+636,Samsung Galaxy A10s,Samsung,Galaxy A10s,4000,6.2,Yes,720,1520,MediaTek Helio G-Series,2000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8499
+637,Huawei Mate 30 Pro,Huawei,Mate 30 Pro,4500,6.53,Yes,1176,2400,Snapdragon 8 Gen-Series,8000,128.0,40.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,77299
+638,Samsung Galaxy Note 10,Samsung,Galaxy Note 10,3500,6.3,Yes,1080,2280,Snapdragon 8 Gen-Series,8000,256.0,12.0,10.0,Android,Yes,Yes,Yes,2,Yes,Yes,69999
+639,Tecno Phantom 9,Tecno,Phantom 9,3500,6.4,Yes,1080,2340,MediaTek Helio G-Series,6000,128.0,16.0,32.0,Android,Yes,Yes,Yes,2,Yes,Yes,12999
+641,Vivo Y12,Vivo,Y12,5000,6.35,Yes,720,1544,MediaTek Helio G-Series,3000,64.0,8.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,9550
+643,Huawei Y9 Prime 2019,Huawei,Y9 Prime 2019,4000,6.59,Yes,1080,2340,MediaTek Helio G-Series,4000,128.0,16.0,16.0,Android,Yes,Yes,No,2,Yes,Yes,14450
+644,Samsung Galaxy A80,Samsung,Galaxy A80,3700,6.7,Yes,1080,2400,MediaTek Dimensity,8000,128.0,48.0,0.0,Android,Yes,Yes,Yes,2,Yes,Yes,35990
+645,Oppo Reno,Oppo,Reno,3765,6.4,Yes,1080,2340,MediaTek Dimensity,8000,128.0,48.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,26990
+646,Samsung Galaxy A2 Core,Samsung,Galaxy A2 Core,2600,5.0,Yes,540,960,MediaTek Helio G-Series,1000,16.0,5.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,5290
+647,Samsung Galaxy A20,Samsung,Galaxy A20,4000,6.4,Yes,720,1560,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,No,1,No,No,9900
+648,Vivo Y91i,Vivo,Y91i,4030,6.22,Yes,720,1520,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6799
+651,Samsung Galaxy Fold,Samsung,Galaxy Fold,4380,7.3,Yes,1536,2152,Snapdragon 8 Gen-Series,12000,512.0,16.0,10.0,Android,Yes,Yes,Yes,2,Yes,Yes,164999
+653,Tecno Camon iAce 2X,Tecno,Camon iAce 2X,3050,5.5,Yes,720,1440,Snapdragon 6-series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,5899
+654,Tecno Camon iAce 2,Tecno,Camon iAce 2,3050,5.5,Yes,720,1440,Snapdragon 6-series,2000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,5199
+656,Vivo Y91,Vivo,Y91,4030,6.22,Yes,720,1520,MediaTek Helio G-Series,2000,32.0,13.0,8.0,Android,Yes,Yes,No,2,Yes,Yes,8349
+658,Oppo R15 Pro,Oppo,R15 Pro,3400,6.28,Yes,1080,2280,MediaTek Helio G-Series,6000,128.0,20.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,14299
+666,Motorola Moto G7 Power,Motorola,Moto G7 Power,5000,6.2,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,10870
+667,Motorola Moto G7,Motorola,Moto G7,3000,6.2,Yes,1080,2270,MediaTek Helio G-Series,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8961
+669,Vivo Y95,Vivo,Y95,4030,6.22,Yes,720,1520,MediaTek Helio G-Series,4000,64.0,13.0,20.0,Android,Yes,Yes,Yes,1,No,No,10499
+671,Vivo Y93,Vivo,Y93,4030,6.2,Yes,720,1580,MediaTek Helio G-Series,3000,64.0,13.0,8.0,Android,Yes,Yes,Yes,1,No,No,9950
+682,Vivo V11,Vivo,V11,3315,6.3,Yes,1080,2340,MediaTek Helio G-Series,6000,64.0,16.0,25.0,Android,Yes,Yes,Yes,2,Yes,Yes,14229
+683,Motorola One,Motorola,One,3000,5.9,Yes,720,1440,MediaTek Helio G-Series,4000,64.0,13.0,8.0,Android,Yes,Yes,No,1,No,No,9490
+692,Samsung Galaxy A8 Star,Samsung,Galaxy A8 Star,3700,6.28,Yes,1880,2220,MediaTek Dimensity,6000,64.0,16.0,24.0,Android,Yes,Yes,Yes,2,No,No,20800
+693,Vivo Y83 Pro,Vivo,Y83 Pro,3260,6.22,Yes,720,1520,MediaTek Helio G-Series,4000,64.0,13.0,8.0,Android,Yes,Yes,Yes,1,No,No,13950
+694,Tecno Camon iSky 2,Tecno,Camon iSky 2,3050,5.5,Yes,720,1440,Snapdragon 6-series,2000,16.0,13.0,13.0,Android,Yes,Yes,No,2,Yes,Yes,5899
+695,Tecno Camon iACE,Tecno,Camon iACE,3050,5.5,Yes,720,1440,Snapdragon 6-series,2000,16.0,13.0,8.0,Android,Yes,Yes,No,2,Yes,Yes,4599
+696,Oppo R17,Oppo,R17,3500,6.4,Yes,1080,2280,MediaTek Helio G-Series,8000,128.0,16.0,25.0,Android,Yes,Yes,Yes,1,No,No,17990
+699,Samsung Galaxy On8 (2018),Samsung,Galaxy On8 (2018),3500,6.0,Yes,720,1480,MediaTek Helio G-Series,4000,64.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,19990
+700,Tecno Camon iTwin,Tecno,Camon iTwin,4000,6.0,Yes,720,1440,Snapdragon 6-series,3000,32.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,8990
+701,Vivo Y71i,Vivo,Y71i,3285,6.0,Yes,720,1440,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,No,Yes,No,1,No,No,7500
+705,Oppo A3s,Oppo,A3s,4230,6.2,Yes,720,1520,MediaTek Helio G-Series,2000,16.0,13.0,8.0,Android,Yes,Yes,Yes,1,No,No,7450
+706,Oppo A5,Oppo,A5,4230,6.2,Yes,720,1520,MediaTek Helio G-Series,4000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8990
+707,Vivo Z10,Vivo,Z10,3225,6.0,Yes,720,1440,MediaTek Helio G-Series,4000,32.0,16.0,24.0,Android,Yes,Yes,Yes,1,No,No,7994
+708,Samsung Galaxy On6,Samsung,Galaxy On6,3000,5.6,Yes,720,1480,MediaTek Helio G-Series,4000,64.0,13.0,8.0,Android,Yes,Yes,No,2,Yes,Yes,17600
+710,Vivo Y81,Vivo,Y81,3260,6.22,Yes,720,1520,MediaTek Helio G-Series,3000,32.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9790
+718,Nokia 3.1,Nokia,3.1,2990,5.2,Yes,720,1440,MediaTek Helio G-Series,2000,16.0,13.0,8.0,Android,Yes,Yes,Yes,1,No,No,5994
+720,Vivo Y83,Vivo,Y83,3260,6.22,Yes,720,1520,MediaTek Helio G-Series,4000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,10399
+728,Nokia X6,Nokia,X6,3060,5.8,Yes,1080,2280,MediaTek Helio G-Series,4000,32.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,6999
+730,Samsung Galaxy J4,Samsung,Galaxy J4,3000,5.5,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6924
+735,Samsung Galaxy A6,Samsung,Galaxy A6,3000,5.6,Yes,720,1480,MediaTek Helio G-Series,4000,32.0,16.0,16.0,Android,Yes,Yes,Yes,1,No,No,12999
+736,Samsung Galaxy J2 (2018),Samsung,Galaxy J2 (2018),2600,5.0,Yes,540,960,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6799
+737,Vivo Y53i,Vivo,Y53i,2500,5.0,Yes,540,960,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,7706
+738,Vivo V9 Youth,Vivo,V9 Youth,3260,6.3,Yes,1080,2280,MediaTek Helio G-Series,4000,32.0,16.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,8990
+739,Moto E5,Motorola,Moto E5,4000,5.7,Yes,720,1440,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,No,2,Yes,Yes,7950
+740,Vivo Y71,Vivo,Y71,3360,6.0,Yes,720,1440,Snapdragon 6-series,3000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8500
+742,Samsung Galaxy J7 Duo,Samsung,Galaxy J7 Duo,3000,5.5,Yes,720,1280,MediaTek Helio G-Series,4000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,No,No,10640
+745,Oppo A83 (2018),Oppo,A83 (2018),3180,5.7,Yes,720,1440,MediaTek Helio G-Series,2000,16.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,9490
+747,Samsung Galaxy J7 Prime 2,Samsung,Galaxy J7 Prime 2,3300,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,10500
+751,Moto G6 Plus,Motorola,Moto G6 Plus,3200,5.93,Yes,1080,2160,MediaTek Helio G-Series,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,12900
+753,Sony Xperia XZ2,Sony,Xperia XZ2,3180,5.7,Yes,1080,2160,Snapdragon 8 Gen-Series,4000,64.0,19.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,57900
+754,Nokia 8110 4G,Nokia,8110 4G,1500,2.45,No,240,320,MediaTek Helio,512,4.0,2.0,0.0,Cyanogen,Yes,Yes,Yes,2,Yes,Yes,2999
+766,Oppo A71 (2018),Oppo,A71 (2018),3000,5.2,Yes,720,1280,MediaTek Helio G-Series,3000,16.0,13.0,5.0,Android,Yes,Yes,No,2,Yes,Yes,7999
+767,Vivo Y53,Vivo,Y53,2500,5.0,Yes,540,960,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8490
+772,Sony Xperia L2,Sony,Xperia L2,3300,5.5,Yes,720,1280,Snapdragon 6-series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,73300
+773,Sony Xperia XA2 Ultra,Sony,Xperia XA2 Ultra,3580,6.0,Yes,1080,1920,Snapdragon 8 Gen-Series,4000,32.0,23.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,74164
+790,Infinix Zero 5,Infinix,Zero 5,4350,5.98,Yes,1080,1920,MediaTek Helio G-Series,6000,64.0,12.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,12999
+801,Redmi Y1 Lite,Xiaomi,Redmi Y1 Lite,3080,5.5,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,5999
+802,Huawei Holly 4 Plus,Huawei,Holly 4 Plus,4000,5.5,Yes,720,1290,Snapdragon 6-series,3000,32.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,14990
+805,Sony Xperia R1 Plus,Sony,Xperia R1 Plus,2620,5.2,Yes,720,1280,MediaTek Helio G-Series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,9500
+806,Sony Xperia R1,Sony,Xperia R1,2620,5.2,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,9990
+809,Nokia 2,Nokia,2,4100,5.0,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6999
+814,Samsung Galaxy J2 (2017),Samsung,Galaxy J2 (2017),2000,4.7,Yes,540,960,Snapdragon 6-series,1000,8.0,5.0,2.0,Android,Yes,Yes,Yes,2,Yes,Yes,6000
+841,Oppo A71,Oppo,A71,3000,5.2,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8490
+847,Sony Xperia XA1 Plus,Sony,Xperia XA1 Plus,3430,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,23.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,15990
+855,Vivo Y69,Vivo,Y69,3000,5.5,Yes,720,1280,MediaTek Helio G-Series,3000,32.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,9500
+868,Asus ZenFone 4,Asus,ZenFone 4,3300,5.5,Yes,1080,1920,MediaTek Helio,4000,64.0,12.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6499
+871,Asus ZenFone 4 Selfie DC (ZD553KL),Asus,ZenFone 4 Selfie DC (ZD553KL),3000,5.5,Yes,720,1280,MediaTek Helio G-Series,4000,64.0,16.0,20.0,Android,Yes,Yes,Yes,2,Yes,Yes,6998
+880,Infinix Hot 4 Pro,Infinix,Hot 4 Pro,4000,5.5,Yes,720,1280,Snapdragon 6-series,3000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,No,Yes,7499
+881,Infinix Note 4,Infinix,Note 4,4300,5.7,Yes,1080,1920,Snapdragon 6-series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,No,Yes,8999
+886,Samsung Galaxy J7 Nxt,Samsung,Galaxy J7 Nxt,3000,5.5,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,10990
+893,Asus ZenFone 4 Selfie,Asus,ZenFone 4 Selfie,3000,5.5,Yes,1080,1920,Snapdragon 6-series,4000,32.0,16.0,12.0,Android,Yes,Yes,Yes,1,Yes,Yes,6449
+898,Samsung Galaxy J7 Max,Samsung,Galaxy J7 Max,3300,5.7,Yes,1080,1920,MediaTek Helio G-Series,4000,32.0,13.0,13.0,Android,Yes,Yes,Yes,2,Yes,Yes,11046
+899,Samsung Galaxy J7 Pro,Samsung,Galaxy J7 Pro,3600,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,64.0,13.0,13.0,Android,Yes,Yes,Yes,2,No,Yes,16900
+907,Motorola Moto C Plus,Motorola,Moto C Plus,4000,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,2.0,Android,Yes,Yes,Yes,2,Yes,Yes,6190
+908,Samsung Z4,Samsung,Z4,1050,4.5,Yes,480,800,Snapdragon 6-series,1000,8.0,5.0,5.0,Tizen,Yes,Yes,Yes,2,Yes,Yes,4790
+913,Asus ZenFone Go 5.5 (ZB552KL),Asus,ZenFone Go 5.5 (ZB552KL),3000,5.5,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6110
+920,Motorola Moto E4 Plus,Motorola,Moto E4 Plus,5000,5.5,Yes,720,1280,Snapdragon 6-series,3000,32.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9999
+924,Tecno i5 Pro,Tecno,i5 Pro,4000,5.5,Yes,720,1280,Snapdragon 6-series,3000,32.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6789
+925,Tecno i3 Pro,Tecno,i3 Pro,3050,5.0,Yes,720,1280,Snapdragon 6-series,3000,16.0,8.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,9993
+926,Tecno i5,Tecno,i5,4000,5.5,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,6629
+927,Tecno i3,Tecno,i3,3050,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,7142
+929,Motorola Moto C,Motorola,Moto C,2350,5.0,Yes,480,854,Snapdragon 6-series,1000,8.0,5.0,2.0,Android,Yes,Yes,Yes,2,Yes,No,5499
+930,Motorola Moto E4,Motorola,Moto E4,2800,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8499
+957,Sony Xperia XA1,Sony,Xperia XA1,2300,5.0,Yes,720,1280,MediaTek Helio G-Series,3000,32.0,23.0,8.0,Android,Yes,Yes,No,2,No,Yes,7994
+959,Nokia 5,Nokia,5,3000,5.2,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+961,Asus ZenFone Go 5.0 LTE (ZB500KL),Asus,ZenFone Go 5.0 LTE (ZB500KL),2600,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,4999
+970,Samsung Galaxy J2 Ace,Samsung,Galaxy J2 Ace,2600,5.0,Yes,540,960,MediaTek Helio,1000,8.0,8.0,5.0,Android,Yes,No,No,2,No,No,5990
+997,Motorola Moto M,Motorola,Moto M,3050,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,32.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,7499
+999,Huawei Mate 9,Huawei,Mate 9,4000,5.9,Yes,1080,1920,Snapdragon 8 Gen-Series,4000,64.0,20.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,53983
+1003,Samsung Galaxy On Nxt,Samsung,Galaxy On Nxt,3300,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,16.0,13.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,11200
+1014,Xiaomi Mi Max Prime,Xiaomi,Mi Max Prime,4850,6.44,Yes,1080,1920,Snapdragon 7-series,4000,128.0,16.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,19999
+1019,Vivo Y55L,Vivo,Y55L,2730,5.2,Yes,1280,720,MediaTek Helio G-Series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,1,No,No,10450
+1020,Google Pixel,Google,Pixel,2770,5.0,Yes,1080,1920,Snapdragon 6-series,4000,32.0,12.3,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,22299
+1026,Samsung Galaxy On8,Samsung,Galaxy On8,3300,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,7999
+1033,Samsung Galaxy J5 Prime,Samsung,Galaxy J5 Prime,2400,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,12499
+1040,Samsung Galaxy Folder 2,Samsung,Galaxy Folder 2,1950,3.8,No,480,800,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,1,No,Yes,16990
+1045,Vivo Y21L,Vivo,Y21L,2000,4.5,Yes,480,854,Snapdragon 6-series,1000,16.0,5.0,2.0,Android,Yes,Yes,Yes,2,Yes,Yes,7100
+1048,Samsung Z2,Samsung,Z2,1500,4.0,Yes,480,800,Snapdragon 6-series,1000,8.0,5.0,0.3,Tizen,Yes,Yes,Yes,2,Yes,Yes,3599
+1057,Asus ZenFone Go (ZB450KL),Asus,ZenFone Go (ZB450KL),2070,4.5,Yes,480,854,Snapdragon 6-series,1000,8.0,8.0,2.0,Android,Yes,Yes,Yes,2,Yes,Yes,4499
+1071,Samsung Galaxy J2 Pro,Samsung,Galaxy J2 Pro,2600,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,10480
+1080,Asus ZenFone 3 Max (ZC520TL),Asus,ZenFone 3 Max (ZC520TL),4100,5.2,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,13990
+1082,Samsung Galaxy On7 Pro,Samsung,Galaxy On7 Pro,3000,5.5,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,5990
+1083,Samsung Galaxy On5 Pro,Samsung,Galaxy On5 Pro,2600,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6480
+1084,Samsung Galaxy J2 (2016),Samsung,Galaxy J2 (2016),2600,5.0,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,5990
+1090,Vivo X7,Vivo,X7,3000,5.2,Yes,1080,1920,MediaTek Helio G-Series,4000,64.0,13.0,16.0,Android,Yes,Yes,Yes,2,Yes,Yes,9999
+1096,Oppo A37,Oppo,A37,2630,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8666
+1099,Xiaomi Redmi 3S,Xiaomi,Redmi 3S,4100,5.0,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6500
+1111,Samsung Galaxy J3 Pro,Samsung,Galaxy J3 Pro,2600,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8299
+1128,Motorola Moto G4 Play,Motorola,Moto G4 Play,2800,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,6990
+1129,Sony Xperia XA Ultra,Sony,Xperia XA Ultra,2700,6.0,Yes,1080,1920,MediaTek Helio G-Series,3000,16.0,21.5,16.0,Android,Yes,Yes,Yes,1,Yes,Yes,7999
+1144,Asus ZenFone Go 4.5 (ZB452KG),Asus,ZenFone Go 4.5 (ZB452KG),2070,4.5,Yes,480,854,Snapdragon 6-series,1000,8.0,5.0,0.3,Android,Yes,Yes,Yes,2,Yes,No,3999
+1156,Asus Zenfone Go 5.0 LTE,Asus,Zenfone Go 5.0 LTE,2500,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,4990
+1158,Samsung Galaxy A9 Pro,Samsung,Galaxy A9 Pro,5000,6.0,Yes,1080,1920,MediaTek Helio G-Series,4000,32.0,16.0,8.0,Android,Yes,Yes,Yes,2,Yes,Yes,19980
+1160,Samsung Galaxy J7 (2016),Samsung,Galaxy J7 (2016),3300,5.5,Yes,720,1080,MediaTek Helio G-Series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,13450
+1161,Samsung Galaxy J5 (2016),Samsung,Galaxy J5 (2016),3100,5.2,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9999
+1162,Vivo Y31L,Vivo,Y31L,2200,4.7,Yes,540,960,Snapdragon 6-series,1000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8599
+1182,Sony Xperia X,Sony,Xperia X,2620,5.0,Yes,1080,1920,MediaTek Helio,3000,32.0,23.0,13.0,Android,Yes,Yes,Yes,1,Yes,Yes,19990
+1183,Sony Xperia XA,Sony,Xperia XA,2300,5.0,Yes,720,1280,MediaTek Helio G-Series,2000,16.0,13.0,8.0,Android,Yes,Yes,Yes,1,Yes,Yes,7994
+1209,Vivo Y51L,Vivo,Y51L,2350,5.0,Yes,540,960,Snapdragon 6-series,2000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9099
+1238,Asus ZenPad C 7.0 (Z170MG),Asus,ZenPad C 7.0 (Z170MG),3450,7.0,No,1024,600,Snapdragon 6-series,1000,8.0,5.0,0.3,Android,Yes,Yes,Yes,2,Yes,No,6199
+1239,Xiaomi Redmi Note Prime,Xiaomi,Redmi Note Prime,3100,5.5,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+1246,Samsung Galaxy A7 (2016),Samsung,Galaxy A7 (2016),3300,5.5,Yes,1080,1920,MediaTek Helio G-Series,3000,16.0,13.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,9999
+1253,Samsung Galaxy J3 (6),Samsung,Galaxy J3 (6),2600,5.0,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,5.0,Android,Yes,Yes,Yes,1,Yes,Yes,4999
+1270,Oppo Neo 7,Oppo,Neo 7,2420,5.0,Yes,540,960,Snapdragon 6-series,1000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8200
+1271,Samsung Galaxy On7,Samsung,Galaxy On7,3000,5.5,Yes,720,1280,Snapdragon 6-series,1000,8.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9977
+1273,Samsung Galaxy On5,Samsung,Galaxy On5,2600,5.0,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,4655
+1282,Samsung Z3,Samsung,Z3,2600,5.0,Yes,720,1280,Snapdragon 6-series,1000,8.0,8.0,5.0,Tizen,Yes,Yes,Yes,2,Yes,No,4990
+1294,Vivo Y15S,Vivo,Y15S,1900,4.5,Yes,854,480,Snapdragon 6-series,1000,8.0,5.0,2.0,Android,Yes,Yes,Yes,2,Yes,No,4999
+1295,Samsung Galaxy J1 Ace,Samsung,Galaxy J1 Ace,1800,4.3,Yes,480,800,MediaTek Helio,512,4.0,5.0,2.0,Android,Yes,Yes,Yes,2,Yes,No,4300
+1296,Vivo Y27L,Vivo,Y27L,2260,4.7,Yes,720,1280,Snapdragon 6-series,1000,16.0,8.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,9001
+1309,Sony Xperia Z5 Premium Dual,Sony,Xperia Z5 Premium Dual,3430,5.5,Yes,2160,3840,Snapdragon 8 Gen-Series,3000,32.0,23.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,57500
+1332,Asus ZenFone 2 Laser (ZE601KL),Asus,ZenFone 2 Laser (ZE601KL),3000,6.0,Yes,1080,1920,MediaTek Helio G-Series,3000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,8999
+1335,Asus ZenFone 2 Laser (ZE500KL),Asus,ZenFone 2 Laser (ZE500KL),2070,5.0,Yes,720,1280,Snapdragon 6-series,2000,8.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,5990
+1336,Sony Xperia M5,Sony,Xperia M5,2600,5.0,Yes,1080,1920,MediaTek Helio G-Series,3000,16.0,21.5,13.0,Android,Yes,Yes,Yes,1,Yes,Yes,5999
+1337,Sony Xperia C5 Ultra,Sony,Xperia C5 Ultra,2930,6.0,Yes,1080,1920,MediaTek Dimensity,2000,16.0,13.0,13.0,Android,Yes,Yes,Yes,1,Yes,Yes,25990
+1350,Vivo V1,Vivo,V1,2300,5.0,Yes,720,1280,Snapdragon 6-series,2000,16.0,13.0,5.0,Android,Yes,Yes,Yes,2,Yes,Yes,15300
